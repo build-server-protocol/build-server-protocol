@@ -14,6 +14,7 @@ title: Implementations
 | scala-cli  | [scala-cli](https://scala-cli.virtuslab.org/)                                   | Scala                   | Supports Scala and Java.                                      |
 | Cargo      | [cargo-bsp](https://github.com/cargo-bsp/cargo-bsp)                             | Rust                    | (Work in progress) Supports Rust.                             |
 | Gradle     | [build-server-for-gradle](https://github.com/microsoft/build-server-for-gradle) | Java                    | Supports Java.                                                |
+| Deder      | [deder](https://github.com/sake92/deder)                                        | Scala                   | Built-in. Supports Scala and Java.                            |
 
 ## Build Clients
 
