@@ -96,6 +96,12 @@ npm.npm_translate_lock(
 )
 use_repo(npm, "npm")
 
+pnpm = use_extension("@aspect_rules_js//npm:extensions.bzl", "pnpm", dev_dependency = True)
+
+# pnpm 9 writes lockfile format 9.0, the same as Dependabot
+pnpm.pnpm(pnpm_version = "9.7.1")
+use_repo(pnpm, "pnpm")
+
 bazel_dep(name = "rules_multirun", version = "0.9.0")
 bazel_dep(name = "aspect_rules_lint", version = "1.0.0-rc10")
 bazel_dep(name = "aspect_bazel_lib", version = "2.8.1")
